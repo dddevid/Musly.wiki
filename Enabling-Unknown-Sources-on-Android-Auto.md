@@ -4,7 +4,6 @@
 
 ---
 
-ù
 ## Requirements
 
 Before you begin, make sure you have:
