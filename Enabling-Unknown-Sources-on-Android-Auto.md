@@ -118,10 +118,10 @@ A: Yes, sideloaded apps compatible with Android Auto will work over both USB and
 
 ## Related Resources
 
-- [[Android Auto Help Center](https://support.google.com/androidauto/?hl=en)](https://support.google.com/androidauto/?hl=en) — Official Google support page for Android Auto
-- [[Android for Cars – Developer Documentation](https://developer.android.com/training/cars)](https://developer.android.com/training/cars) — Official Android developer guide for building and testing car apps
-- [[Android Debug Bridge (adb)](https://developer.android.com/tools/adb)](https://developer.android.com/tools/adb) — Official reference for ADB commands, including `adb install`
-- [[Get started with Android Auto](https://support.google.com/androidauto/answer/6348019?hl=en)](https://support.google.com/androidauto/answer/6348019?hl=en) — Official setup guide from Google Support
+- [Android Auto Help Center](https://support.google.com/androidauto/?hl=en) - Official Google support page for Android Auto
+- [Android for Cars – Developer Documentation](https://developer.android.com/training/cars) - Official Android developer guide for building and testing car apps
+- [Android Debug Bridge (adb)](https://developer.android.com/tools/adb) - Official reference for ADB commands, including `adb install`
+- [Get started with Android Auto](https://support.google.com/androidauto/answer/6348019?hl=en) - Official setup guide from Google Support
 
 ---
 
