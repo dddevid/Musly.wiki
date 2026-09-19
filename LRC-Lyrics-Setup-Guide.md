@@ -135,3 +135,5 @@ If you have many songs, consider using automated scripts or tools that:
 **Final tip:** Start by adding lyrics to one or two songs to familiarize yourself with the process, then proceed with the rest of your library.
 
 *This guide is part of the Musly project to enhance your music experience.*
+
+*Last updated: January 2026*
