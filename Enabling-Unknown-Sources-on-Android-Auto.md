@@ -125,4 +125,6 @@ A: Yes, sideloaded apps compatible with Android Auto will work over both USB and
 
 ---
 
+*This guide is part of the Musly project to enhance your music experience.*
+
 *Last updated: May 2026*
